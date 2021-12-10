@@ -27,6 +27,7 @@ a un servidor remoto encargado de registrarlos en una base de datos [MySQL](http
 
 La adquisicion de temperatura la realiza el sensor analogico [LM35](https://www.ti.com/lit/ds/symlink/lm35.pdf) que genera un nivel de tension proporcional a la temperatura ambiente con una factor de escala de 10mV/ºC. Este valor de tension es luego digitalizado por el ADC[^1] del nodo [ESP32](https://www.espressif.com/en/products/devkits).   
 
+[^1]: Conversor Analogico/Digital.
+
 <img src="https://github.com/belferramola/DiploTest/blob/main/wiki_images/lm35_curva.bmp" alt="Curva Transferencia Temp/Tension" width="60%" height="60%">  
 
-[^1]: Conversor Analogico/Digital.
